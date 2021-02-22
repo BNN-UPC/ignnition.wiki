@@ -10,6 +10,6 @@ The preferred workflow to send contributions to the project is:
 If you cannot use git, Github offers an automated download link for the lastest development revision of the code at [https://github.com/knowledgedefinednetworking/ignnition/archive/ignnition-nightly.zip](https://github.com/knowledgedefinednetworking/ignnition/archive/ignnition-nightly.zip)
 
 # Software maintainers
-The current maintainers of the OOR code are listed below
-* David Pujol
-* Miquel Ferriol
+The current maintainers of the code are listed below:
+* David Pujol-Perich
+* Miquel Ferriol-Galmés
