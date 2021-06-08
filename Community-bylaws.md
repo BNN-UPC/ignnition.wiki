@@ -1,4 +1,4 @@
-### IGNNITION Framework: Fast prototyping of Graph Neural Networks
+### IGNNITION: Fast prototyping of Graph Neural Networks for communication networks
 
 IGNNITION is a framework for fast prototyping of Graph Neural Networks (GNN). With this framework, users can design and run their own GNNs in a matter of a few hours, no tensorflow or pytorch knowledge required. IGNNITION is released under the Apache License Version 2.0. Participation in the community is open to anyone, and can be done through the project mailing lists, where all development activity happens.
 
@@ -20,8 +20,8 @@ After September 1st, 2022, a PMC based on merit in contributions and demonstrati
 
 The current members of the PMC are:
 
-* D. Pujol-Perich (david.pujol.perich< at >upc.edu)
-* J. Suárez-Varela (jose-rafael.suarez-varela< at >upc.edu)
-* Miquel Ferriol (mferriol< at >ac.upc.edu)
-* Albert Cabellos (Alberto.cabellos< at >upc.edu)
-* P. Barlet-Ros (pbarlet< at >ac.upc.edu)
+* David Pujol-Perich (david.pujol.perich< at >upc.edu)
+* José Suárez-Varela (jose-rafael.suarez-varela< at >upc.edu)
+* Miquel Ferriol-Galmés (mferriol< at >ac.upc.edu)
+* Albert Cabellos-Aparicio (alberto.cabellos< at >upc.edu)
+* Pere Barlet-Ros (pbarlet< at >ac.upc.edu)
