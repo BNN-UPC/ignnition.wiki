@@ -8,9 +8,9 @@ In order to work in any of our projects, it is strongly recommended having a bas
 Application process: 
 1. Have a quick look at our project: https://ignnition.org/
 2. Send an email to jordi.paillisse [@] upc.edu with:
-* Brief CV with contact information
-* Proposed project, either your own idea or one form the list below
-* Include a tentative timeline of your project according to the GSoC schedule
+    * Brief CV with contact information
+    * Proposed project, either your own idea or one form the list below
+    * Include a tentative timeline of your project according to the GSoC schedule
 
 ## GSoC Ideas List
 
