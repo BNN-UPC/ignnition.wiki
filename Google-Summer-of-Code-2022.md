@@ -21,4 +21,4 @@ Application process:
     * Add summaries and warnings at the end of each epoch.
     * Save all parameters (training options, model, etc) to a file, then print the values for each experiment.
     * Make it possible that `train_and_validate()` and `predict()` accept a list of files.
-* **Featrues in the loss function:** make it possible to define features globally or per node in the loss function (`training_options` file).
+* **Contribute to the IGNNITION library** with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)].
