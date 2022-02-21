@@ -15,8 +15,8 @@ Application process:
 ## GSoC Ideas List
 
 * **Update to TensorFlow v2.7:** make all necessary modifications in order to support TensorFlow v2.7
-* **Automatic TensorFlow normalization:** 
-* **Add Grid Search functionalities:** include global variables to the training process.
+* **Automatic TensorFlow normalization:** Implement automatic feature normalization/standardization (e.g. min-max, z-score).
+* **Add Grid Search functionalities:** implement grid search to tune the different model hyperparameters defined by the user.
 * **Usability improvements:** this project aims to enhance user experience by adding several helpful features, for example: 
     * Add summaries and warnings at the end of each epoch.
     * Save all parameters (training options, model, etc) to a file, then print the values for each experiment.
