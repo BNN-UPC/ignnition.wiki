@@ -14,6 +14,7 @@ Application process:
 
 ## GSoC Ideas List
 
+* **Contribute to the IGNNITION library** with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)].
 * **Update to TensorFlow v2.7:** make all necessary modifications in order to support TensorFlow v2.7
 * **Automatic TensorFlow normalization:** Implement automatic feature normalization/standardization (e.g. min-max, z-score).
 * **Add Grid Search functionalities:** implement grid search to tune the different model hyperparameters defined by the user.
@@ -21,4 +22,3 @@ Application process:
     * Add summaries and warnings at the end of each epoch.
     * Save all parameters (training options, model, etc) to a file, then print the values for each experiment.
     * Make it possible that `train_and_validate()` and `predict()` accept a list of files.
-* **Contribute to the IGNNITION library** with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)].
