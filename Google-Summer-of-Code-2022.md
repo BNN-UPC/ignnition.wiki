@@ -14,10 +14,46 @@ Application process:
 
 ## GSoC Ideas List
 
-|Project| Description | Project Size |  Rating | Preferred Skills  | Expected outcomes | Possible Mentors |
-|-------|-------------|--------------|---------|-------------------|-------------------|------------------|
-|  IGNNITION Library         |Contribute to the IGNNITION library with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)] | 350h | Medium | Basic knowledge of computer networks, TensorFlow  | A new model for the IGNNITION Library  | Jordi Paillisse (jordi.paillisse@upc.edu)
-|TensorFlow upate| Make all necessary modifications in order to support TensorFlow v2.7  | 350h | Medium | Medium-Advanced TensorFlow | Branch with TF v2.7 | Miquel Ferriol (miquel.ferriol@upc.edu) | 
-|Automatic TensorFlow normalization|Implement automatic feature normalization/standardization (e.g. min-max, z-score).|350h|Medium|TensorFlow, Neural Networks| Incorporte feature to the main branch | Miquel Ferriol (miquel.ferriol@upc.edu)
-|Add Grid Search functionalities|Implement grid search to tune the different model hyperparameters defined by the user.|350h|Easy|TensorFlow | Create new branch with the feature and ready to merge| Jose Suarez (jose.suarez-varela@upc.edu)| 
-|Usability improvements| This project aims to enhance user experience by adding several helpful features, for example: <br>  * Add summaries and warnings at the end of each epoch. <br> * Save all parameters (training options, model, etc) to a file, then print the values for each experiment. <br> * Make it possible that `train_and_validate()` and `predict()` accept a list of files. |350h |Easy|TensorFlow, basic UI | Successful integration with main branch | Jordi Paillisse (jordi.paillisse@upc.edu)
+### IGNNITION Library     
+* **Description:** Contribute to the IGNNITION library with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)]
+* **Project Size:** 350h
+* **Rating:** Medium
+* **Preferred Skills:** Basic knowledge of computer networks, TensorFlow
+* **Expected Outcomes:** A new model for the IGNNITION Library 
+* **Possible Mentors:** Jose Suarez (jose.suarez-varela@upc.edu), Jordi Paillisse (jordi.paillisse@upc.edu)
+
+### TensorFlow v2.7 Update
+* **Description:** Make all necessary modifications in order to support TensorFlow v2.7  
+* **Project Size:** 350h
+* **Rating:** Medium
+* **Preferred Skills:** Medium-Advanced TensorFlow
+* **Expected Outcomes:** Branch with TF v2.7
+* **Possible Mentors:** Miquel Ferriol (miquel.ferriol@upc.edu), Jordi Paillisse (jordi.paillisse@upc.edu)
+
+### Automatic TensorFlow normalization
+* **Description:** Implement automatic feature normalization/standardization (e.g. min-max, z-score).
+* **Project Size:** 350h
+* **Rating:** Medium
+* **Preferred Skills:** TensorFlow, Neural Networks
+* **Expected Outcomes:** Incorporate feature to the main branch 
+* **Possible Mentors:** Miquel Ferriol (miquel.ferriol@upc.edu), Jose Suarez (jose.suarez-varela@upc.edu)
+
+### Add Grid Search functionalities
+* **Description:** Implement grid search to tune the different model hyperparameters defined by the user.
+* **Project Size:** 350h
+* **Rating:** Easy
+* **Preferred Skills:** TensorFlow
+* **Expected Outcomes:** Create new branch with the feature and ready to merge
+* **Possible Mentors:** Jose Suarez (jose.suarez-varela@upc.edu), Miquel Ferriol (miquel.ferriol@upc.edu)
+
+### Usability improvements
+* **Description:** This project aims to enhance user experience by adding several helpful features, for example: 
+    * Add summaries and warnings at the end of each epoch. 
+    * Save all parameters (training options, model, etc) to a file, then print the values for each experiment. 
+    * Make it possible that `train_and_validate()` and `predict()` accept a list of files. 
+* **Project Size:** 350h
+* **Rating:** Easy
+* **Preferred Skills:** TensorFlow, basic UI
+* **Expected Outcomes:** Successful integration with main branch 
+* **Possible Mentors:** Jordi Paillisse (jordi.paillisse@upc.edu), Miquel Ferriol (miquel.ferriol@upc.edu)
+
