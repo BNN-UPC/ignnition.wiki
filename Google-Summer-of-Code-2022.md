@@ -18,7 +18,7 @@ Application process:
 * **Description:** Contribute to the IGNNITION library with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)]. The student will create a dataset and a GNN model with IGNNITION, and test its performance. The resulting model will be incorporated to the IGNNITION library.
 * **Project Size:** 350h
 * **Rating:** Easy
-* **Preferred Skills:** Basic Python, basic machine learning knowledge,curiosity for new applications and use cases.
+* **Preferred Skills:** Basic Python, basic machine learning knowledge, curiosity for new applications and use cases.
 * **Expected Outcomes:** A new model for the IGNNITION Library 
 * **Possible Mentors:** Jose Suarez (jose.suarez-varela@upc.edu), Jordi Paillisse (jordi.paillisse@upc.edu), Albert Cabellos (alberto.cabellos@upc.edu)
 
