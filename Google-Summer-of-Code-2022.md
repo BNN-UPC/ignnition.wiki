@@ -17,7 +17,7 @@ Application process:
 ### IGNNITION Library     
 * **Description:** Contribute to the IGNNITION library with examples of popular GNN models [[Link](https://github.com/BNN-UPC/ignnition/tree/main/examples)]
 * **Project Size:** 350h
-* **Rating:** Medium
+* **Rating:** Easy
 * **Preferred Skills:** Basic knowledge of computer networks, TensorFlow
 * **Expected Outcomes:** A new model for the IGNNITION Library 
 * **Possible Mentors:** Jose Suarez (jose.suarez-varela@upc.edu), Jordi Paillisse (jordi.paillisse@upc.edu)
@@ -41,7 +41,7 @@ Application process:
 ### Add Grid Search functionalities
 * **Description:** Implement grid search to tune the different model hyperparameters defined by the user.
 * **Project Size:** 350h
-* **Rating:** Easy
+* **Rating:** Hard
 * **Preferred Skills:** TensorFlow
 * **Expected Outcomes:** Create new branch with the feature and ready to merge
 * **Possible Mentors:** Jose Suarez (jose.suarez-varela@upc.edu), Miquel Ferriol (miquel.ferriol@upc.edu)
@@ -52,7 +52,7 @@ Application process:
     * Save all parameters (training options, model, etc) to a file, then print the values for each experiment. 
     * Make it possible that `train_and_validate()` and `predict()` accept a list of files. 
 * **Project Size:** 350h
-* **Rating:** Easy
+* **Rating:** Medium
 * **Preferred Skills:** TensorFlow, basic UI
 * **Expected Outcomes:** Successful integration with main branch 
 * **Possible Mentors:** Jordi Paillisse (jordi.paillisse@upc.edu), Miquel Ferriol (miquel.ferriol@upc.edu)
